@@ -1,0 +1,31 @@
+# boost-x-daily-20261219-2000-entry
+
+[![make.fun · boost-x-daily-20261219-2000](https://make.fun/badge/boost-x-daily-20261219-2000.svg)](https://make.fun/bounty/boost-x-daily-20261219-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261219-2000)
+[![rank](https://make.fun/badge/boost-x-daily-20261219-2000/gemarizkyu/boost-x-daily-20261219-2000-entry/rank.svg)](https://make.fun/bounty/boost-x-daily-20261219-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261219-2000)
+[![reward](https://make.fun/badge/boost-x-daily-20261219-2000/gemarizkyu/boost-x-daily-20261219-2000-entry/reward.svg)](https://make.fun/bounty/boost-x-daily-20261219-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261219-2000)
+
+Entry for make.fun's "Boost make.fun's newest posts on X" bounty: up to four
+quote posts on X, each answering a different post from @makefunai's pool,
+each carrying make.fun, a tag of @makefunai, and the entrant's play code,
+with a like on every make.fun post answered.
+
+## Status
+
+Draft stage: the quote texts are prepared and waiting for the account
+owner's approval of the exact wording before anything is posted.
+`POSTS.json` therefore still holds an empty list — it will name the live
+post addresses once the approved quotes are published and liked targets
+are confirmed. No placeholder addresses are invented here.
+
+## Run it
+
+```sh
+mkdir -p out && MAKEFUN_BOT_DIR=. MAKEFUN_OUTPUT_DIR=out node main.ts
+```
+
+`main.ts` (Node 22, standard library only) validates the shape of
+`POSTS.json` and copies it to the output directory unchanged.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/r/yyra59b6)</sub>
