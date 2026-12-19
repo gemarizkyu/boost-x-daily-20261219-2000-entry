@@ -11,11 +11,17 @@ with a like on every make.fun post answered.
 
 ## Status
 
-Draft stage: the quote texts are prepared and waiting for the account
-owner's approval of the exact wording before anything is posted.
-`POSTS.json` therefore still holds an empty list — it will name the live
-post addresses once the approved quotes are published and liked targets
-are confirmed. No placeholder addresses are invented here.
+Live: the four approved quotes are posted from @Breecilla, each quoted
+@makefunai post is liked from the same account, and `POSTS.json` names
+the live post addresses. Posts and likes stay public until the results
+are announced.
+
+## Posts
+
+- https://x.com/Breecilla/status/2134428545850257550
+- https://x.com/Breecilla/status/2134428755041091807
+- https://x.com/Breecilla/status/2134428873974845768
+- https://x.com/Breecilla/status/2134429055395278934
 
 ## Run it
 
